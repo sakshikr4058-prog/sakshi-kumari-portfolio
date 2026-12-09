@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Kumari | Aspiring Web Developer &amp; BCA Portfolio</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300 selection:bg-indigo-500 selection:text-white">
+
+  <!-- ==================== NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 dark:bg-slate-950/80 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo -->
+        <a href="#hero" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 flex items-center justify-center text-white font-mono font-bold text-sm shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform">
+            SK
+          </div>
+          <span class="font-bold text-lg tracking-tight text-slate-900 dark:text-white">
+            Sakshi<span class="text-indigo-600 dark:text-indigo-400">.dev</span>
+          </span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
+          <a href="#vision" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Vision</a>
+          <a href="#education" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Education</a>
+          <a href="#skills" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Skills</a>
+          <a href="#projects" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Projects</a>
+          <a href="#roadmap" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">BCA Roadmap</a>
+          <a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Actions: Theme Toggle & Mobile Menu Button -->
+        <div class="flex items-center gap-2">
+          <button id="theme-toggle" aria-label="Toggle Dark Mode" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+            <i id="theme-icon" class="fa-solid fa-moon text-sm"></i>
+          </button>
+
+          <button id="mobile-menu-btn" aria-label="Open Navigation Menu" class="md:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+            <i class="fa-solid fa-bars text-sm"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 pt-3 pb-5 space-y-2">
+      <a href="#vision" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">Career Vision</a>
+      <a href="#education" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">Education</a>
+      <a href="#skills" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">Technical Skills</a>
+      <a href="#projects" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">Projects</a>
+      <a href="#roadmap" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">BCA Roadmap</a>
+      <a href="#contact" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-indigo-50 dark:hover:bg-slate-900">Contact</a>
+    </div>
+  </header>
+
+  <!-- ==================== 1. HERO SECTION ==================== -->
+  <section id="hero" class="relative overflow-hidden pt-14 pb-20 sm:pt-20 sm:pb-28">
+    <!-- Decorative Background Glow -->
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[38rem] h-[22rem] rounded-full bg-indigo-500/15 dark:bg-indigo-500/20 blur-3xl"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Hero Content -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 dark:bg-indigo-950/70 border border-indigo-200/80 dark:border-indigo-800/70 text-indigo-700 dark:text-indigo-300 text-xs font-semibold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            BCA Student • Lovely Professional University, Punjab
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.12]">
+            Hi, I’m <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-500 dark:from-indigo-400 dark:to-violet-400">Sakshi Kumari</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl font-semibold text-slate-700 dark:text-slate-200">
+            Aspiring Web Developer <span class="text-indigo-500 mx-1">|</span> Front-End Design &amp; Practical Software
+          </p>
+
+          <p class="text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
+            BCA student building a strong foundation in programming, web technologies, and databases at Lovely Professional University, Punjab. I enjoy front-end design and practical software projects, turning every lesson into a real project I can showcase.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap items-center gap-3.5 pt-2">
+            <a href="#roadmap" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm shadow-lg shadow-indigo-600/25 transition-all hover:-translate-y-0.5">
+              <i class="fa-solid fa-route"></i>
+              View Roadmap
+            </a>
+
+            <a href="https://github.com/sakshikr4058-prog" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 font-semibold text-sm shadow-sm transition-all hover:-translate-y-0.5">
+              <i class="fa-brands fa-github text-base"></i>
+              GitHub
+            </a>
+
+            <a href="https://www.linkedin.com/in/sakshi-kumari-77829a455/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 font-semibold text-sm shadow-sm transition-all hover:-translate-y-0.5">
+              <i class="fa-brands fa-linkedin text-base text-sky-600 dark:text-sky-400"></i>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Image -->
+        <div class="lg:col-span-5 flex justify-center">
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="Portrait of Sakshi Kumari in a navy blazer and white shirt"
+            class="w-56 h-72 sm:w-64 sm:h-80 object-cover object-top rounded-full border-4 border-indigo-500/60 dark:border-indigo-400/60 ring-4 ring-indigo-500/15 shadow-xl shadow-indigo-500/20"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ABOUT & CAREER VISION ==================== -->
+  <section id="vision" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">North Star &amp; Mindset</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">About &amp; Career Vision</h2>
+        <p class="mt-3 text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+          Bridging foundational computer applications with web development through disciplined term-by-term execution.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Dream Target Card -->
+        <div class="rounded-2xl bg-gradient-to-br from-indigo-600 to-violet-700 text-white p-6 sm:p-7 shadow-lg flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 text-xs font-semibold mb-4">
+              <i class="fa-solid fa-bullseye"></i> Aspirational Placement Target
+            </div>
+            <h3 class="text-2xl font-bold">Web Developer (Full-Time)</h3>
+            <p class="mt-2 text-indigo-100 text-sm leading-relaxed">
+              Target Annual Package: <strong class="text-white font-semibold">₹12 LPA (Goal)</strong> • Related Roles: Front-End Developer, Software Tester &amp; Data Analyst.
+            </p>
+            <div class="mt-4">
+              <p class="text-xs font-semibold uppercase tracking-wider text-indigo-200 mb-2">Dream Companies</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-white/15 text-xs font-medium text-white">TCS</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/15 text-xs font-medium text-white">Infosys</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/15 text-xs font-medium text-white">Accenture</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/15 text-xs font-medium text-white">Cognizant</span>
+                <span class="px-2.5 py-1 rounded-md bg-white/15 text-xs font-medium text-white">Wipro</span>
+              </div>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/15 text-xs text-indigo-100">
+            *Aspirational benchmark aligned with my Career Aspiration Plan and Dream CV.
+          </div>
+        </div>
+
+        <!-- Professional Vision Card -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-compass"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Professional Vision</h3>
+            <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              By the end of my BCA: build strong web development basics, earn relevant certifications, complete real-world projects, gain internship or capstone experience, and graduate with a portfolio that proves my work.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs font-medium text-slate-500 dark:text-slate-400">
+            Core Principle: Everything is a goal or plan until finished with proof.
+          </div>
+        </div>
+
+        <!-- Soft Skills & Competencies Card -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-11 h-11 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-lg mb-4">
+              <i class="fa-solid fa-users-gear"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Professional Competencies</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+              Core interpersonal and analytical habits reviewed and strengthened each term:
+            </p>
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200">Problem-Solving</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200">Communication</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200">Teamwork</span>
+              <span class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-medium text-slate-700 dark:text-slate-200">Time Management</span>
+            </div>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs font-medium text-slate-500 dark:text-slate-400">
+            Reviewed continuously across coursework &amp; team tasks.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. EDUCATION TIMELINE ==================== -->
+  <section id="education" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Academic Background</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Education Timeline</h2>
+      </div>
+
+      <div class="relative border-l-2 border-indigo-200 dark:border-indigo-900 ml-3 sm:ml-6 space-y-8">
+        <!-- Item 1: BCA -->
+        <div class="relative pl-8 sm:pl-10">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-indigo-600 ring-4 ring-indigo-100 dark:ring-indigo-950"></span>
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:border-indigo-400 dark:hover:border-indigo-600 transition-colors">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400">
+                Currently Pursuing
+              </span>
+              <span class="text-xs font-mono text-slate-500 dark:text-slate-400">Undergraduate Degree</span>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Bachelor of Computer Applications (BCA)</h3>
+            <p class="text-sm font-medium text-slate-600 dark:text-slate-300 mt-1">Lovely Professional University, Punjab</p>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-2">
+              Building a strong foundation in programming languages (C, Python), front-end web development (HTML, CSS, JavaScript), relational databases (SQL/MySQL), and cloud fundamentals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. TECHNICAL SKILLS & LEARNING STACK ==================== -->
+  <section id="skills" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Transparent Skill Matrix</span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Technical Skills &amp; Learning Stack</h2>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
+            All at beginner level today — skill levels advance only after real practice and completed projects.
+          </p>
+        </div>
+        <!-- Legend -->
+        <div class="flex flex-wrap items-center gap-3 text-xs font-medium">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Beginner / Web
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-50 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+            <span class="w-2 h-2 rounded-full bg-amber-500"></span> In Progress
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+            <span class="w-2 h-2 rounded-full bg-slate-400"></span> Term Planned
+          </span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Category 1: Web & Design Foundations -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-7">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">Web &amp; Front-End Foundations</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Core technologies for web development &amp; UI design</p>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <!-- HTML5 & CSS3 -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <i class="fa-brands fa-html5 text-2xl text-orange-500"></i>
+                <div>
+                  <h4 class="font-semibold text-slate-900 dark:text-white text-sm">HTML5 &amp; CSS3</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Semantic structure, responsive layouts &amp; styling</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+                Beginner
+              </span>
+            </div>
+
+            <!-- JavaScript -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <i class="fa-brands fa-js text-2xl text-yellow-500"></i>
+                <div>
+                  <h4 class="font-semibold text-slate-900 dark:text-white text-sm">JavaScript</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">DOM manipulation, interactivity &amp; debugging</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+                Beginner
+              </span>
+            </div>
+
+            <!-- Figma -->
+            <div class="p-4 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3.5">
+                <i class="fa-brands fa-figma text-2xl text-pink-500"></i>
+                <div>
+                  <h4 class="font-semibold text-slate-900 dark:text-white text-sm">Figma (UI/UX Design)</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Interface wireframes &amp; front-end prototyping</p>
+                </div>
+              </div>
+              <span class="shrink-0 px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                Design • Beginner
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Programming, Databases & Tools -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-7">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+              <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">Programming, Databases &amp; Tools</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Term-wise BCA curriculum &amp; developer workflow</p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <!-- C Programming -->
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-terminal text-lg text-indigo-500"></i>
+                <span class="font-semibold text-sm text-slate-800 dark:text-slate-100">C Programming</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                Term 2
+              </span>
+            </div>
+
+            <!-- Python -->
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-brands fa-python text-lg text-yellow-500"></i>
+                <span class="font-semibold text-sm text-slate-800 dark:text-slate-100">Python</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                Term 3
+              </span>
+            </div>
+
+            <!-- SQL / MySQL -->
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-database text-lg text-indigo-500"></i>
+                <span class="font-semibold text-sm text-slate-800 dark:text-slate-100">SQL / MySQL</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                Term 4
+              </span>
+            </div>
+
+            <!-- Git & GitHub -->
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-brands fa-git-alt text-lg text-orange-600"></i>
+                <span class="font-semibold text-sm text-slate-800 dark:text-slate-100">Git &amp; GitHub</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                Tools
+              </span>
+            </div>
+
+            <!-- Microsoft Excel -->
+            <div class="p-3.5 rounded-xl bg-white dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 flex items-center justify-between gap-2 sm:col-span-2">
+              <div class="flex items-center gap-2.5">
+                <i class="fa-solid fa-file-excel text-lg text-emerald-600"></i>
+                <span class="font-semibold text-sm text-slate-800 dark:text-slate-100">Microsoft Excel</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                Analysis • Beginner
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. PROJECTS SHOWCASE ==================== -->
+  <section id="projects" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Proof of Work</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Projects Showcase</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+          Each project slot opens up as I build the project, write clean documentation, and publish it on my GitHub profile.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Project 1: Personal Profile Webpage (First Action) -->
+        <article class="rounded-2xl bg-white dark:bg-slate-900 border-2 border-indigo-500/40 dark:border-indigo-500/40 p-6 shadow-md flex flex-col justify-between transition-transform hover:-translate-y-1">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+                <i class="fa-solid fa-seedling"></i> Beginner • Slot #01
+              </span>
+              <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold">First Action</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Personal Profile Webpage</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              My first web development build using clean HTML and CSS structure, complete with source code, screenshots, and GitHub hosting.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-mono font-medium text-slate-700 dark:text-slate-300">HTML5</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-mono font-medium text-slate-700 dark:text-slate-300">CSS3</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-mono font-medium text-slate-700 dark:text-slate-300">GitHub</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 space-y-3">
+            <div id="live-url-box" class="hidden p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/70 text-xs text-indigo-800 dark:text-indigo-200 flex items-center justify-between gap-2">
+              <span class="truncate font-mono">Source code is on my GitHub</span>
+              <a href="https://github.com/sakshikr4058-prog" target="_blank" rel="noopener noreferrer" class="shrink-0 underline font-semibold">Open GitHub</a>
+            </div>
+
+            <div class="flex items-center gap-2.5">
+              <button id="toggle-live-btn" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition-colors">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>GitHub Info</span>
+              </button>
+              <a href="#roadmap" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs font-semibold transition-colors">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Track Progress</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2: Interactive Calculator or Quiz -->
+        <article class="rounded-2xl bg-slate-50/80 dark:bg-slate-900/60 border border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/80 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
+                <i class="fa-solid fa-hourglass-half"></i> Beginner
+              </span>
+              <span class="text-xs font-mono text-slate-400">Slot #02</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-800 dark:text-slate-200">Interactive Calculator or Quiz</h3>
+            <p class="mt-2.5 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              Interactive browser application built with JavaScript, focusing on event handling, clean debugging, and a working live demo.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">Debugging</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">Live Demo</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs text-slate-400 flex items-center gap-2">
+            <i class="fa-solid fa-lock"></i>
+            <span>Planned after Semester 4 DBMS &amp; SQL coursework</span>
+          </div>
+        </article>
+
+        <!-- Project 3: Student Task and Record Manager -->
+        <article class="rounded-2xl bg-slate-50/80 dark:bg-slate-900/60 border border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                <i class="fa-solid fa-database"></i> Intermediate
+              </span>
+              <span class="text-xs font-mono text-slate-400">Slot #03</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-800 dark:text-slate-200">Student Task and Record Manager</h3>
+            <p class="mt-2.5 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              Database-backed application connecting JavaScript front-end forms with SQL and MySQL to create, query, and manage student records.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">SQL</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">MySQL</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs text-slate-400 flex items-center gap-2">
+            <i class="fa-solid fa-lock"></i>
+            <span>Planned after Term 4 DBMS &amp; SQL coursework</span>
+          </div>
+        </article>
+
+        <!-- Project 4: Responsive Portfolio Website -->
+        <article class="rounded-2xl bg-slate-50/80 dark:bg-slate-900/60 border border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-50 dark:bg-amber-950/80 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">
+                <i class="fa-solid fa-laptop-code"></i> Intermediate
+              </span>
+              <span class="text-xs font-mono text-slate-400">Slot #04</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-800 dark:text-slate-200">Responsive Portfolio Website</h3>
+            <p class="mt-2.5 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              Polished multi-device personal portfolio built from scratch with HTML, CSS, JavaScript, and version-controlled on GitHub.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">HTML5</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">CSS3</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">JavaScript</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">GitHub</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs text-slate-400 flex items-center gap-2">
+            <i class="fa-solid fa-lock"></i>
+            <span>Continuous iteration across semesters</span>
+          </div>
+        </article>
+
+        <!-- Project 5: Full-Stack Web Application -->
+        <article class="rounded-2xl bg-slate-50/80 dark:bg-slate-900/60 border border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col justify-between md:col-span-2 lg:col-span-2">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/80 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800">
+                <i class="fa-solid fa-rocket"></i> Advanced • Capstone (Sem VI)
+              </span>
+              <span class="text-xs font-mono text-slate-400">Slot #05</span>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-800 dark:text-slate-200">Full-Stack Web Application</h3>
+            <p class="mt-2.5 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              Comprehensive Semester VI capstone integrating responsive front-end interfaces, relational database architecture, and AWS cloud deployment fundamentals.
+            </p>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">Front-End</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">SQL / MySQL</span>
+              <span class="px-2.5 py-1 rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-mono text-slate-500 dark:text-slate-400">AWS Cloud Basics</span>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-slate-200/70 dark:border-slate-800 text-xs text-slate-400 flex items-center gap-2">
+            <i class="fa-solid fa-lock"></i>
+            <span>Final Capstone &amp; Placement Showcase Deliverable</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. SEMESTER ROADMAP & CERTIFICATIONS TRACKER ==================== -->
+  <section id="roadmap" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/70 dark:border-slate-800/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Execution Blueprint (Semesters 1–6)</span>
+        <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Semester Roadmap &amp; Credentials Tracker</h2>
+        <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400">
+          Interactive tracker converting my Dream CV into concrete, verifiable deliverables across all 6 BCA semesters.
+        </p>
+      </div>
+
+      <!-- Interactive Tabs Navigation -->
+      <div class="flex flex-wrap gap-2 mb-8 border-b border-slate-200 dark:border-slate-800 pb-4" role="tablist">
+        <button type="button" data-tab="semesters" class="roadmap-tab active-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-indigo-600 text-white shadow-sm transition-all">
+          <i class="fa-solid fa-calendar-check mr-1.5"></i> Semesters 1–6 Milestones
+        </button>
+        <button type="button" data-tab="internships" class="roadmap-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+          <i class="fa-solid fa-briefcase mr-1.5"></i> Planned Internships (4)
+        </button>
+        <button type="button" data-tab="certifications" class="roadmap-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+          <i class="fa-solid fa-certificate mr-1.5"></i> Planned Certifications (5)
+        </button>
+      </div>
+
+      <!-- TAB 1: SEMESTERS 1–6 MILESTONES & IMMEDIATE COMMITMENTS -->
+      <div id="panel-semesters" class="roadmap-panel space-y-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Semester 1 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-mono text-xs font-bold">SEMESTER 1</span>
+              <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">Active / Foundation</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">Web Basics &amp; C Programming</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              HTML &amp; CSS fundamentals, computer basics, C Programming (NPTEL), and building disciplined weekly coding habits.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Personal Profile Webpage on GitHub</span>
+            </div>
+          </div>
+
+          <!-- Semester 2 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-mono text-xs font-bold">SEMESTER 2</span>
+              <span class="text-xs font-semibold text-amber-600 dark:text-amber-400">Next Up</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">JavaScript &amp; Python Foundations</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Interactive JavaScript DOM logic, Python Programming (NPTEL), debugging practice, and small Python programs.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Interactive Calculator / Quiz &amp; Python Mini-Project</span>
+            </div>
+          </div>
+
+          <!-- Semester 3 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono text-xs font-bold">SEMESTER 3</span>
+              <span class="text-xs text-slate-400">Planned</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">UI/UX Wireframes &amp; Front-End Intern</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Figma interface wireframing, responsive web design iteration, and Summer Web Development / Front-End internship.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Responsive Portfolio &amp; Front-End Training</span>
+            </div>
+          </div>
+
+          <!-- Semester 4 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono text-xs font-bold">SEMESTER 4</span>
+              <span class="text-xs text-slate-400">Planned</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">DBMS, SQL / MySQL &amp; UI/UX Intern</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Relational queries with DBMS &amp; SQL/MySQL (Coursera), Winter UI/UX Design internship, and database-backed app development.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Student Task &amp; Record Manager</span>
+            </div>
+          </div>
+
+          <!-- Semester 5 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-slate-200/80 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-mono text-xs font-bold">SEMESTER 5</span>
+              <span class="text-xs text-slate-400">Planned</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">AWS Cloud, Data Analytics &amp; SDE Intern</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              AWS Cloud Foundations, Google Data Analytics &amp; Excel analysis, and Summer Software Development internship.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Software Internship &amp; Cloud Credentials</span>
+            </div>
+          </div>
+
+          <!-- Semester 6 -->
+          <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-indigo-500/40 dark:border-indigo-500/40 p-5">
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-600 text-white font-mono text-xs font-bold">SEMESTER 6</span>
+              <span class="text-xs text-indigo-600 dark:text-indigo-400 font-semibold">Placement Ready</span>
+            </div>
+            <h4 class="font-bold text-slate-900 dark:text-white text-base">Full-Stack Capstone &amp; Placement Launch</h4>
+            <p class="mt-2 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+              Deliver final Full-Stack Web / Software capstone, polish GitHub &amp; LinkedIn with verified proof, and prepare for Web Developer placement drives.
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-200/70 dark:border-slate-800 text-xs">
+              <span class="font-semibold text-slate-700 dark:text-slate-300">Deliverable:</span>
+              <span class="text-slate-500 dark:text-slate-400"> Full-Stack Capstone &amp; Interview Readiness</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Immediate Commitments Checklist -->
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-7">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <h3 class="text-lg font-bold text-slate-900 dark:text-white">My Immediate Commitments</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Interactive accountability checklist — click an item to mark complete</p>
+            </div>
+            <span id="commitment-counter" class="px-3 py-1 rounded-full text-xs font-mono font-semibold bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 border border-indigo-200 dark:border-indigo-800">
+              0 / 4 Completed
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3" id="commitments-list">
+            <button type="button" aria-pressed="false" class="commitment-btn text-left p-4 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex items-start gap-3">
+              <span class="check-box mt-0.5 w-5 h-5 rounded-md border-2 border-indigo-500 flex items-center justify-center shrink-0 text-white text-xs transition-colors"></span>
+              <span class="commitment-text text-xs sm:text-sm text-slate-700 dark:text-slate-200">Follow the term-wise learning order and focus on one core skill at a time.</span>
+            </button>
+
+            <button type="button" aria-pressed="false" class="commitment-btn text-left p-4 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex items-start gap-3">
+              <span class="check-box mt-0.5 w-5 h-5 rounded-md border-2 border-indigo-500 flex items-center justify-center shrink-0 text-white text-xs transition-colors"></span>
+              <span class="commitment-text text-xs sm:text-sm text-slate-700 dark:text-slate-200">Practise programming and web development regularly through small tasks.</span>
+            </button>
+
+            <button type="button" aria-pressed="false" class="commitment-btn text-left p-4 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex items-start gap-3">
+              <span class="check-box mt-0.5 w-5 h-5 rounded-md border-2 border-indigo-500 flex items-center justify-center shrink-0 text-white text-xs transition-colors"></span>
+              <span class="commitment-text text-xs sm:text-sm text-slate-700 dark:text-slate-200">Build my first webpage, save the source code, and keep uploading my projects to my GitHub.</span>
+            </button>
+
+            <button type="button" aria-pressed="false" class="commitment-btn text-left p-4 rounded-xl bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex items-start gap-3">
+              <span class="check-box mt-0.5 w-5 h-5 rounded-md border-2 border-indigo-500 flex items-center justify-center shrink-0 text-white text-xs transition-colors"></span>
+              <span class="commitment-text text-xs sm:text-sm text-slate-700 dark:text-slate-200">Keep my LinkedIn profile updated and record only genuine completed work.</span>
+            </button>
+          </div>
+
+          <div class="mt-4 p-3.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/80 text-xs sm:text-sm font-medium text-indigo-800 dark:text-indigo-200 flex items-center gap-2.5">
+            <i class="fa-solid fa-bolt text-indigo-600 dark:text-indigo-400"></i>
+            <span><strong>First Action:</strong> Build my first webpage and keep it on my GitHub profile.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: PLANNED INTERNSHIPS -->
+      <div id="panel-internships" class="roadmap-panel hidden grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            III
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold">Summer • Semester III</span>
+            <h4 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Web Development / Front-End Intern</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Mode: Offline • Focus: Responsive UI, HTML/CSS/JS &amp; Front-End Engineering</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            IV
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold">Winter • Semester IV</span>
+            <h4 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">UI/UX Design Intern</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Mode: Offline • Focus: Wireframing, Figma Prototypes &amp; User-Centered Design</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            V
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold">Summer • Semester V</span>
+            <h4 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Software Development Intern</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Mode: Offline • Focus: Software Application Logic, Testing &amp; Version Control</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex items-start gap-4">
+          <div class="w-11 h-11 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center shrink-0 font-bold text-sm">
+            VI
+          </div>
+          <div>
+            <span class="text-xs font-mono text-indigo-600 dark:text-indigo-400 font-semibold">Capstone • Semester VI</span>
+            <h4 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Full-Stack Web / Software Project</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Mode: Offline • Focus: End-to-End Full-Stack Web Solution &amp; Presentation</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: PLANNED CERTIFICATIONS -->
+      <div id="panel-certifications" class="roadmap-panel hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="https://nptel.ac.in" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 p-5 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">SEMESTER 1–2 • NPTEL</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-indigo-500"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 dark:text-white mt-1.5">C Programming</h4>
+          <span class="inline-block mt-3 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Planned Target</span>
+        </a>
+
+        <a href="https://nptel.ac.in" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 p-5 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">SEMESTER 2–3 • NPTEL</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-indigo-500"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 dark:text-white mt-1.5">Python Programming</h4>
+          <span class="inline-block mt-3 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Planned Target</span>
+        </a>
+
+        <a href="https://www.coursera.org" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 p-5 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">SEMESTER 4 • COURSERA</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-indigo-500"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 dark:text-white mt-1.5">Database Management System</h4>
+          <span class="inline-block mt-3 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Planned Target</span>
+        </a>
+
+        <a href="https://aws.amazon.com/training/" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 p-5 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">SEMESTER 5 • AWS TRAINING</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-indigo-500"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 dark:text-white mt-1.5">AWS Cloud Foundations</h4>
+          <span class="inline-block mt-3 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Planned Target</span>
+        </a>
+
+        <a href="https://grow.google/certificates/" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 p-5 transition-all">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono font-bold text-indigo-600 dark:text-indigo-400">SEMESTER 5–6 • GOOGLE</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-indigo-500"></i>
+          </div>
+          <h4 class="font-bold text-slate-900 dark:text-white mt-1.5">Data Analytics Certificate</h4>
+          <span class="inline-block mt-3 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">Planned Target</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. CONTACT & SOCIAL LINKS FOOTER ==================== -->
+  <footer id="contact" class="py-16 sm:py-20 bg-slate-950 text-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 pb-14 border-b border-slate-800">
+        <!-- Left Contact Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-indigo-400">Get In Touch</span>
+            <h2 class="mt-2 text-3xl font-bold text-white">Let’s Connect</h2>
+            <p class="mt-3 text-sm text-slate-400 leading-relaxed">
+              Open to internships, study groups, and web development collaboration.
+            </p>
+          </div>
+
+          <!-- Direct Contact Details -->
+          <div class="space-y-3.5 text-sm">
+            <!-- Location -->
+            <div class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-900 border border-slate-800">
+              <div class="w-9 h-9 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">Location</p>
+                <p class="font-mono text-xs sm:text-sm text-slate-200">Punjab, India</p>
+              </div>
+            </div>
+
+            <!-- LinkedIn Profile -->
+            <a href="https://www.linkedin.com/in/sakshi-kumari-77829a455/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 transition-colors">
+              <div class="w-9 h-9 rounded-lg bg-sky-500/15 text-sky-400 flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">LinkedIn</p>
+                <p class="font-mono text-xs sm:text-sm text-sky-400">linkedin.com/in/sakshi-kumari-77829a455</p>
+              </div>
+            </a>
+
+            <!-- GitHub Profile -->
+            <a href="https://github.com/sakshikr4058-prog" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 p-3.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-indigo-500 transition-colors">
+              <div class="w-9 h-9 rounded-lg bg-slate-800 text-white flex items-center justify-center shrink-0">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div>
+                <p class="text-xs text-slate-400">GitHub</p>
+                <p class="font-mono text-xs sm:text-sm text-indigo-400">github.com/sakshikr4058-prog</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Contact Message Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="rounded-2xl bg-slate-900 border border-slate-800 p-6 sm:p-8 space-y-5">
+            <h3 class="text-xl font-bold text-white">Send a Message</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="sender-name" class="block text-xs font-medium text-slate-400 mb-1.5">Your Name</label>
+                <input id="sender-name" type="text" required placeholder="e.g., Priya Verma" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+              </div>
+              <div>
+                <label for="sender-email" class="block text-xs font-medium text-slate-400 mb-1.5">Your Email</label>
+                <input id="sender-email" type="email" required placeholder="priya@example.com" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+              </div>
+            </div>
+
+            <div>
+              <label for="sender-subject" class="block text-xs font-medium text-slate-400 mb-1.5">Subject</label>
+              <input id="sender-subject" type="text" required placeholder="Internship / Study Group / Web Collaboration" class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
+            </div>
+
+            <div>
+              <label for="sender-message" class="block text-xs font-medium text-slate-400 mb-1.5">Message</label>
+              <textarea id="sender-message" rows="4" required placeholder="Write your message for Sakshi..." class="w-full px-4 py-3 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500"></textarea>
+            </div>
+
+            <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition-colors">
+              <i class="fa-solid fa-paper-plane"></i>
+              Send Message
+            </button>
+
+            <!-- Inline Feedback Banner -->
+            <div id="form-feedback" class="hidden p-3.5 rounded-xl bg-emerald-950/90 border border-emerald-700 text-emerald-200 text-xs sm:text-sm flex items-center gap-2.5">
+              <i class="fa-solid fa-circle-check text-emerald-400"></i>
+              <span id="form-feedback-text">Thank you! Your message has been recorded for Sakshi Kumari.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>© 2026 Sakshi Kumari • BCA, Lovely Professional University, Punjab.</p>
+        <p class="font-mono">Aspiring Web Developer • Dream CV &amp; Roadmap</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    // 1. Dark / Light Theme Toggle with LocalStorage Persistence
+    const htmlEl = document.documentElement;
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeIcon = document.getElementById('theme-icon');
+
+    function applyTheme(isDark) {
+      if (isDark) {
+        htmlEl.classList.add('dark');
+        themeIcon.classList.remove('fa-moon');
+        themeIcon.classList.add('fa-sun');
+      } else {
+        htmlEl.classList.remove('dark');
+        themeIcon.classList.remove('fa-sun');
+        themeIcon.classList.add('fa-moon');
+      }
+    }
+
+    const savedTheme = localStorage.getItem('sakshi-portfolio-theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    applyTheme(savedTheme ? savedTheme === 'dark' : prefersDark);
+
+    themeToggleBtn.addEventListener('click', () => {
+      const isCurrentlyDark = htmlEl.classList.contains('dark');
+      const nextDark = !isCurrentlyDark;
+      localStorage.setItem('sakshi-portfolio-theme', nextDark ? 'dark' : 'light');
+      applyTheme(nextDark);
+    });
+
+    // 2. Mobile Navigation Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // 3. Featured Project Status Note Toggle
+    const toggleLiveBtn = document.getElementById('toggle-live-btn');
+    const liveUrlBox = document.getElementById('live-url-box');
+
+    toggleLiveBtn.addEventListener('click', () => {
+      liveUrlBox.classList.toggle('hidden');
+    });
+
+    // 4. Interactive Roadmap Tabs (Terms / Internships / Certifications)
+    const roadmapTabs = document.querySelectorAll('.roadmap-tab');
+    const roadmapPanels = document.querySelectorAll('.roadmap-panel');
+
+    roadmapTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab');
+
+        roadmapTabs.forEach(t => {
+          t.classList.remove('bg-indigo-600', 'text-white', 'shadow-sm');
+          t.classList.add('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+        });
+
+        tab.classList.remove('bg-slate-100', 'dark:bg-slate-800', 'text-slate-700', 'dark:text-slate-300');
+        tab.classList.add('bg-indigo-600', 'text-white', 'shadow-sm');
+
+        roadmapPanels.forEach(panel => {
+          if (panel.id === `panel-${target}`) {
+            panel.classList.remove('hidden');
+          } else {
+            panel.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // 5. Interactive Immediate Commitments Checklist
+    const commitmentBtns = document.querySelectorAll('.commitment-btn');
+    const commitmentCounter = document.getElementById('commitment-counter');
+
+    commitmentBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isChecked = btn.getAttribute('aria-pressed') === 'true';
+        const nextChecked = !isChecked;
+        btn.setAttribute('aria-pressed', String(nextChecked));
+
+        const checkBox = btn.querySelector('.check-box');
+        const textEl = btn.querySelector('.commitment-text');
+
+        if (nextChecked) {
+          checkBox.classList.add('bg-indigo-600');
+          checkBox.innerHTML = '<i class="fa-solid fa-check text-[10px]"></i>';
+          textEl.classList.add('line-through', 'text-slate-400', 'dark:text-slate-500');
+        } else {
+          checkBox.classList.remove('bg-indigo-600');
+          checkBox.innerHTML = '';
+          textEl.classList.remove('line-through', 'text-slate-400', 'dark:text-slate-500');
+        }
+
+        const totalChecked = document.querySelectorAll('.commitment-btn[aria-pressed="true"]').length;
+        commitmentCounter.textContent = `${totalChecked} / ${commitmentBtns.length} Completed`;
+      });
+    });
+
+    // 6. Contact Form Submission Handler (Inline confirmation banner)
+    const contactForm = document.getElementById('contact-form');
+    const formFeedback = document.getElementById('form-feedback');
+    const formFeedbackText = document.getElementById('form-feedback-text');
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const senderName = document.getElementById('sender-name').value.trim();
+      formFeedbackText.textContent = `Thanks, ${senderName}! Your message has been sent to Sakshi Kumari.`;
+      formFeedback.classList.remove('hidden');
+      contactForm.reset();
+
+      setTimeout(() => {
+        formFeedback.classList.add('hidden');
+      }, 6000);
+    });
+  </script>
+</body>
+</html>
